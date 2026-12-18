@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulador de Cajero Automático</title>
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="stylesheet" href="estilo2.css">
+</head>
+<body>
+  <main class="cajero-contenedor">
+    <h1>Cajero Automático</h1>
+
+    <!-- Carga cuenta.html; si se abre en local sin servidor, conserva la estructura -->
+    <div id="contenedor-cuenta">
+      <section class="panel-info" aria-label="Información de la cuenta">
+        <div class="dato">
+          <span>Saldo disponible</span>
+          <strong id="saldo-disponible">Bs 3.500</strong>
+        </div>
+        <div class="dato">
+          <span>Retiro mínimo</span>
+          <strong id="retiro-minimo">Bs 57</strong>
+        </div>
+        <div class="dato">
+          <span>Retiro máximo</span>
+          <strong id="retiro-maximo">Bs 5.000</strong>
+        </div>
+        <div class="dato">
+          <span>Comisión por retiro</span>
+          <strong id="comision-retiro">Bs 0</strong>
+        </div>
+      </section>
+    </div>
+
+    <section class="panel-botones">
+      <h2>Seleccione el importe que desea retirar</h2>
+      <div class="grid-botones">
+        <button type="button" class="btn-monto" data-monto="57">Bs 57</button>
+        <button type="button" class="btn-monto" data-monto="100">Bs 100</button>
+        <button type="button" class="btn-monto" data-monto="200">Bs 200</button>
+        <button type="button" class="btn-monto" data-monto="500">Bs 500</button>
+      </div>
+    </section>
+
+    <section class="panel-ingreso">
+      <label for="otro-importe">Otro importe</label>
+      <input
+        type="number"
+        id="otro-importe"
+        name="otro-importe"
+        placeholder="Ingrese un monto entero"
+        step="1"
+        min="1"
+      >
+      <button type="button" id="btn-retirar" class="btn-retirar">
+        Retirar dinero
+      </button>
+    </section>
+
+    <div id="mensaje" class="mensaje" role="status" aria-live="polite"></div>
+  </main>
+
+  <script src="script.js"></script>
+  <script src="script2.js"></script>
+</body>
+</html>

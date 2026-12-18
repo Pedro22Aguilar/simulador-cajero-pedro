@@ -1,0 +1,49 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.cajero-contenedor {
+  width: 100%;
+  max-width: 440px;
+  padding: 28px;
+}
+
+.panel-info {
+  padding: 16px;
+  margin-bottom: 22px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.dato {
+  display: flex;
+  flex-direction: column;
+}
+
+.panel-botones {
+  margin-bottom: 22px;
+}
+
+.grid-botones {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.panel-ingreso {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
